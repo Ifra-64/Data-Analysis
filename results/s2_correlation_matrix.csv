@@ -1,0 +1,6 @@
+,Customers,Meals_Prepared,Meals_Sold,Waste_Rate,Profit
+Customers,1.0,0.86,0.956,-0.324,0.562
+Meals_Prepared,0.86,1.0,0.898,0.1,0.349
+Meals_Sold,0.956,0.898,1.0,-0.337,0.62
+Waste_Rate,-0.324,0.1,-0.337,1.0,-0.623
+Profit,0.562,0.349,0.62,-0.623,1.0

@@ -1,0 +1,6 @@
+,Advertising_Cost,Website_Visitors,Orders_Received,Net_Revenue,Profit
+Advertising_Cost,1.0,0.905,0.766,0.734,0.565
+Website_Visitors,0.905,1.0,0.837,0.815,0.665
+Orders_Received,0.766,0.837,1.0,0.949,0.802
+Net_Revenue,0.734,0.815,0.949,1.0,0.897
+Profit,0.565,0.665,0.802,0.897,1.0

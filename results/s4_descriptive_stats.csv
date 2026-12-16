@@ -1,0 +1,4 @@
+Variable,N,Mean,Median,Mode,Min,Max,Range,Q1,Q3,IQR,Sample_Var,Sample_SD,P90,Skewness,CV
+Bank_Return,89,0.3315,0.3158,Not meaningful (unique),-2.3311,2.5212,4.8523,-0.4319,1.1149,1.5468,1.0383,1.019,1.6714,-0.137,N/A (signed return)
+Tech_Return,89,-0.2296,-0.1875,Not meaningful (unique),-9.0087,3.9185,12.9272,-1.4318,1.5627,2.9945,5.7931,2.4069,3.0278,-0.661,N/A (signed return)
+Energy_Return,89,0.3404,0.2138,Not meaningful (unique),-3.5553,4.6805,8.2358,-0.759,1.2269,1.9859,2.6563,1.6298,2.5843,0.31,N/A (signed return)

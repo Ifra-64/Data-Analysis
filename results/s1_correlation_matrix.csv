@@ -1,0 +1,6 @@
+,Customers,Units_Sold,Marketing_Expenses,Net_Revenue,Profit
+Customers,1.0,0.672,0.423,0.551,0.231
+Units_Sold,0.672,1.0,0.303,0.9,0.48
+Marketing_Expenses,0.423,0.303,1.0,0.133,-0.309
+Net_Revenue,0.551,0.9,0.133,1.0,0.659
+Profit,0.231,0.48,-0.309,0.659,1.0

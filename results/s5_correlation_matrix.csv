@@ -1,0 +1,5 @@
+,Monthly_Income,Family_Size,Total_Expense,Savings
+Monthly_Income,1.0,-0.022,0.888,0.908
+Family_Size,-0.022,1.0,0.293,-0.306
+Total_Expense,0.888,0.293,1.0,0.614
+Savings,0.908,-0.306,0.614,1.0
